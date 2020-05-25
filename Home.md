@@ -1,5 +1,7 @@
 ## Welcome to Trustee Wallet Wiki!
 
+![](https://i.ibb.co/2cgscJx/faq120.png)
+
 To get your sytuation resolved, find the relevant article here and follow instructions.
 Use the search bar or navigate through the categories below.
 
