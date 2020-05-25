@@ -4,3 +4,10 @@
 * [Legal status](https://docs.google.com/document/d/1YQ81Wi__y88uA_j1UwadWJF2fp3RCuC0WkGF4uPLJWE/edit)
 * [Blog](https://blog.trustee.deals/blog/)
 
+***
+* [Bitcointalk](https://bitcointalk.org/index.php?topic=5248514)
+* [Facebook](https://www.facebook.com/Trustee.Wallet/)
+* [Telegram](https://t.me/trustee_wallet)
+* [Instagram](https://www.instagram.com/trustee_wallet/)
+* [Twitter](https://twitter.com/Trustee_Wallet)
+
