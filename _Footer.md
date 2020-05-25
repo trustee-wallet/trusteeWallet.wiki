@@ -3,3 +3,4 @@
 * [Term of use](https://docs.google.com/document/d/1UXQvLBRnpni9xim9pjiX6VVIVCjS4eSDxfFvAtF_QL4/edit)
 * [Legal status](https://docs.google.com/document/d/1YQ81Wi__y88uA_j1UwadWJF2fp3RCuC0WkGF4uPLJWE/edit)
 * [Blog](https://blog.trustee.deals/blog/)
+
