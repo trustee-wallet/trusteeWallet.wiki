@@ -11,11 +11,11 @@ Go to the Buy tab, select the direction of purchase, specify the amount, add inf
 Go to the Sell tab, select the direction of the sale, specify the amount, add information about the bank card and click "Sell." Read the details of the sale and click "Sell", specify the network commission for the transaction and click "Send". Expect receipt of funds on a bank card.
  
 ## What is the wallet fee for conversion?
-Trustee commission is 0.2% of the amount exchanged. The total commission for the conversion includes the provider fee + Trustee Wallet commission and is:
-* Purchase / sale for UAH cards: 1.7%
-* Purchase for RUB cards: 1.7%
-* Sale for RUB cards: 2.7% + 50 RUB
-* Purchase through Qiwi: 0.2%
+Trustee commission is 0.5% of the amount exchanged. The total commission for the conversion includes the provider fee + Trustee Wallet commission and is:
+* Purchase / sale for UAH cards: 2.0%
+* Purchase for RUB cards: 2.0%
+* Sale for RUB cards: 3.0% + 50 RUB
+* Purchase through Qiwi: 0.5%
 
 ## What are the buy/sell limits for UAH cards?
 * Purchase in one operation - from 150 UAH to 24 000 UAH (BTC, ETH, LTC, XRP, UAX, USDT omni / erc20)
